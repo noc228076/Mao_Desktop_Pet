@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.can3 binary
+*.cmo3 binary
+*.ico binary
+*.moc3 binary
+*.png binary
